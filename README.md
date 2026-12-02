@@ -52,13 +52,31 @@ I am especially interested in opportunities where I can learn from real engineer
 - AI-assisted solutions and workflow automation
 - Git-based version control and collaborative development
 
-## Featured Project
+## Portfolio
 
-### ViberOS
+### Personal and academic projects
 
-A terminal-based Python project created to explore software structure, interactive command-line experiences and iterative development.
+- **Ekon** — local point-of-sale prototype for small shops. It covers product lookup, checkout and sales history with a FastAPI backend and SQLite or PostgreSQL. [Repository](https://github.com/Kaapywara/ekon)
+- **C exercises** — computer science coursework, including three iterations of a terminal quiz, from modular code to file-based persistence and rankings. [Repository](https://github.com/Kaapywara/exercicios-c)
+- **Web stopwatch** — browser-based stopwatch and countdown timer with lap tracking, keyboard shortcuts and translations. [Repository](https://github.com/Kaapywara/cronometro)
 
-**Current status:** the latest milestone is stable and will remain the reference version for the rest of the year. The project is in maintenance mode: it is usable in its current state, although some known bugs, refactoring work and possible improvements remain.
+### Team projects and contributions
+
+#### ParkingHub
+
+Academic parking reservation app with an interactive map and simulated payments. The team published the streamlined version under Petterson's account. [Repository](https://github.com/pettersonpapa/projeto-estacionamento-ubc) · [Live demo](https://pettersonpapa.github.io/projeto-estacionamento-ubc/)
+
+**Team** — Paulo Henrique Alves de Almeida, Matheus Avanzo dos Santos, Murilo Roselini, Petterson Augusto Papa de Souza and Raphael Souza Araujo Barbosa.
+
+#### Carteira de Investimentos
+
+Academic C application for tracking an investment portfolio, with local storage and an educational fixed-income simulator. [Repository](https://github.com/paulo-henrique-alves-de-almeida/carteira_de_investimentos) · [Video demo](https://youtu.be/DtPJ8nQRFoY)
+
+**Team** — Paulo Henrique Alves de Almeida, Murilo Roselini, Raphael Souza Araujo Barbosa, Matheus Avanzo dos Santos, Petterson Augusto Papa de Souza and Pedro Henrique Mello Rodrigues.
+
+#### ViberOS
+
+Retro-inspired terminal project in Python maintained by the ViberOS organization and its contributors. I contributed under both **M-Avanzo** and **Kaapywara**. [Repository](https://github.com/ViberOS/viber_os) · [Contributors](https://github.com/ViberOS/viber_os/graphs/contributors)
 
 ## Currently Learning
 
