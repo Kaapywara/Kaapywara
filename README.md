@@ -59,6 +59,7 @@ I am especially interested in opportunities where I can learn from real engineer
 - **Ekon** — local point-of-sale prototype for small shops. It covers product lookup, checkout and sales history with a FastAPI backend and SQLite or PostgreSQL. [Repository](https://github.com/Kaapywara/ekon)
 - **C exercises** — computer science coursework, including three iterations of a terminal quiz, from modular code to file-based persistence and rankings. [Repository](https://github.com/Kaapywara/exercicios-c)
 - **Web stopwatch** — browser-based stopwatch and countdown timer with lap tracking, keyboard shortcuts and translations. [Repository](https://github.com/Kaapywara/cronometro)
+- **Python exercises** — additional command-line exercises covering dates, number algorithms, formatted input and audio conversion. [Repository](https://github.com/Kaapywara/exercicios-python)
 
 ### Team projects and contributions
 
